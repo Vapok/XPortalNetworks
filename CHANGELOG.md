@@ -1,9 +1,12 @@
-# 2.0.16 - Valheim 1.0.30 Update & Dependency Alignment
-* **Compatibility**: Updated dependencies for Valheim 1.0.30 stability.
+# 2.0.17 - Valheim 1.0.32 Update & Dependency Alignment
+* **Compatibility**: Updated Jotunn to 2.30.3 and dependencies for Valheim 1.0.32 stability.
 
 <details>
 <summary><b>2.0 Changelog History (Valheim Release)</b> (<i>click to expand</i>)</summary>
 
+
+### 2.0.16 - Valheim 1.0.30 Update & Dependency Alignment
+* **Compatibility**: Updated dependencies for Valheim 1.0.30 stability.
 ### 2.0.15 - Valheim 1.0.21 Update & Portal Stability Fixes
 * **Portal UI & World Reload**: Fixed errors when closing the portal configuration panel quickly or reloading a world session.
 * **Documentation**: Added AI transparency audit disclosure to README.

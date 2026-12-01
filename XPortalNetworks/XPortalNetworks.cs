@@ -93,6 +93,9 @@ namespace XPortalNetworks
         [System.Diagnostics.CodeAnalysis.SuppressMessage("CodeQuality", "IDE0051:Remove unused private members", Justification = "MonoBehaviour.OnDestroy occurs when a Scene or game ends.")]
         private void OnDestroy()
         {
+            if (XPortalNetworksConfig.Instance == null)
+                return;
+
             Log.Debug("Full portal list:");
             KnownPortalsManager.Instance.ReportAllPortals();
 
